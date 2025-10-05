@@ -24,8 +24,11 @@
 | Project | Description | Tech Stack |
 |----------|--------------|-------------|
 | 🍽️ **Delicious Bites (Restaurant Website)** | Fully responsive restaurant website with cart, order, and reservation features | HTML, CSS, JavaScript, LocalStorage, Fetch API |
-| 📈 **Football Player Value Predictor App** | Streamlit-based web app for predicting player market values | Python, Streamlit, Scikit-learn |
 | 📬 **Flask Order Management API** | Backend API for restaurant order handling and admin dashboard | Python, Flask, REST API |
+
+
+  🧮Machine Learning Project
+  | 📈 **Football Player Value Predictor App** | Streamlit-based web app for predicting player market values | Python, Streamlit, Scikit-learn |
 
 
 🛠️ Tech Stack
@@ -47,7 +50,7 @@
 
 🌐 [GitHub](https://github.com/Bhavyashree914)  
 💼 [LinkedIn](https://www.linkedin.com/in/bhavya-shree-bb7857260)  
-📧 **bhavyav6021@gmail.com** *(replace with your email)*  
+📧 **bhavyav6021@gmail.com**   
 
 
 ⭐ *"Building data-driven and interactive applications that make an impact."*
